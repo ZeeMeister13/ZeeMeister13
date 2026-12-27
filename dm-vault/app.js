@@ -172,7 +172,7 @@ function sceneHtml(c, s, list) {
   const pins = k => (s.pins || []).filter(p => spot(p) === k).map(p => pinHtml(s, p)).join('') + (S.pin?.s === s.id && !S.pin.id && S.pin.i === k ? pinForm(s) : '');
   const here = c.now === s.id, gs = awards(c.id).filter(g => g.sid === s.id);
   return `<div class="wrap scene"><article>
-    ${s.ch ? `<p class="dim">${esc(s.ch)}</p>` : ''}<h2>${i + 1}. ${esc(s.n || 'Untitled scene')}</h2>
+    ${s.ch ? `<p class="dim">${esc(s.ch)}</p>` : ''}<h2><span class="no">${i + 1}.</span> ${esc(s.n || 'Untitled scene')}</h2>
     <div class="row">${here ? btn('finish', next ? 'Finish and move on' : 'Finish this scene', { s: s.id }, 'main') : btn('here', 'Party is here', { s: s.id }, 'main')}${btn('edit', 'Edit scene', { s: s.id })}${here ? '' : s.st ? btn('st', 'Mark as not played', { s: s.id, v: '' }) : btn('st', 'Skip', { s: s.id, v: 'skip' })}</div>
     ${bs.length ? bs.map((b, k) => `<div class="block"><div class="txt">${md(b)}</div>${btn('pin', 'Note', { s: s.id, i: k }, 'quiet add')}</div>${pins(k)}`).join('') : `<p>Nothing written for this scene yet. ${btn('edit', 'Write it', { s: s.id })}</p>`}
     <h3>Notes on the whole scene</h3>${pins(-1)}${S.pin?.s === s.id && !S.pin.id && S.pin.i === -1 ? '' : btn('pin', 'Add a note', { s: s.id, i: -1 })}
