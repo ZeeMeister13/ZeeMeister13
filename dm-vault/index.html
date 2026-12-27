@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DM vault</title>
+<meta name="claude:search" content="A Dungeon Master's private toolkit for D&amp;D 5e. Write campaigns scene by scene, run them from a dungeon map that tracks progress, pin notes to exact paragraphs, and log the XP, gold and items each character gains. Look up SRD monsters, spells and conditions, and keep house rules and notes. Blue-ink dungeon map look. Also a campaign manager, DM screen or party tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Grenze:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#campaigns">DM vault</a>
+  <nav id="nav" aria-label="Sections"></nav>
+  <button id="find" type="button">Look up <kbd>/</kbd></button>
+</header>
+<p id="status" role="status" hidden></p>
+<main id="main" tabindex="-1"><p class="wrap">Opening the vault…</p></main>
+<dialog id="lookup" aria-label="Look up">
+  <div class="lk-head">
+    <input id="lk-q" type="text" inputmode="search" placeholder="Monster, spell, condition, house rule, note" aria-label="Look up" autocomplete="off">
+    <button id="lk-x" type="button">Close</button>
+  </div>
+  <div id="lk-out"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
