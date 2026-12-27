@@ -1,6 +1,7 @@
 # DM vault
 
 A private toolkit for running D&D 5e: campaigns written scene by scene on a map, notes pinned to exact paragraphs,
+shops and other locations with stock, fights with initiative, HP and stat blocks,
 party tracking (XP, levels, gold, inventory, what each character gained and where), house rules, notes, and lookup for
 the free SRD monsters, spells and conditions (2014 and 2024 rules).
 
